@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IPL Scoreboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <img src="mi.webp" class="mi-logo">
+    <img src="csk.png" class="csk-logo">
+    <div class="container">
+
+        <h1>🏏 IPL SCOREBOARD</h1>
+      
+        <h2>MI vs CSK</h2>
+       <p class="toss">
+   🪙 Toss: MI choose to bat first
+</p>
+        <div class="score" id="score">
+            0 / 0
+        </div>
+
+        <div class="overs" id="overs">
+            Overs: 0.0
+        </div>
+
+        <div class="buttons">
+
+            <button onclick="addRuns(1)">
+                +1 Run
+            </button>
+
+            <button onclick="addRuns(4)">
+                +4 Runs
+            </button>
+
+            <button onclick="addRuns(6)">
+                +6 Runs
+            </button>
+
+            <button class="wicket-btn" onclick="addWicket()">
+                Wicket
+            </button>
+
+            <button class="reset-btn" onclick="resetMatch()">
+                Reset Match
+            </button>
+
+        </div>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</hthml>
